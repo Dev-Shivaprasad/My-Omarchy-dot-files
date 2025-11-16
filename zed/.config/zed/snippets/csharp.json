@@ -1,0 +1,22 @@
+{
+  "CSharp Controller": {
+    "prefix": "cscontroller",
+    "body": [
+      "using Microsoft.AspNetCore.Mvc;",
+      "",
+      "namespace CSharp.Controllers;",
+      "",
+      "[ApiController]",
+      "[Route(\"[controller]\")]",
+      "public class ${1:ControllerName} : ControllerBase",
+      "{",
+      "\t[HttpGet]",
+      "\tprivate string Hello()",
+      "\t{",
+      "\t\treturn \"Hello\";",
+      "\t}",
+      "}"
+    ],
+    "description": "Creates a basic C# API controller"
+  }
+}
